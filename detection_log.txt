@@ -1,0 +1,6 @@
+ANZEN ROAD SAFETY ALERT SYSTEM
+========================================
+Severity : 🔴 HIGH SEVERITY
+Action   : BRAKE IMMEDIATELY - Multiple hazards detected
+Score    : 58.3
+Hazards  : bus (91.4%), person (80.8%), person (74.0%), person (73.3%), person (68.4%), person (66.3%), car (52.4%), bus (47.3%), person (45.9%), bicycle (40.0%), truck (37.3%), traffic light (36.2%)
